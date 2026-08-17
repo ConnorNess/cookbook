@@ -1,12 +1,14 @@
 {
     "name": "Fried chicken 🍗",
+    "notes": "Wife like crispy",
     "ingredients": [
         {
             "name": "Chicken breast",
             "amount": ""
         },
         {
-            "Marinade": [
+            "name": "Marinade",
+            "subsection": [
                 {
                     "name": "Soy",
                     "amount": "30g"
@@ -26,8 +28,8 @@
             ]
         },
         {
-            "Breading": [
-    
+            "name": "Breading",
+            "subsection": [
                 {
                     "name": "Flour",
                     "amount": "200g"
