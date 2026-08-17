@@ -1,0 +1,88 @@
+{
+    "name": "Fried chicken 🍗",
+    "ingredients": [
+        {
+            "name": "Chicken breast",
+            "amount": ""
+        },
+        {
+            "Marinade": [
+                {
+                    "name": "Soy",
+                    "amount": "30g"
+                },
+                {
+                    "name": "Mirin",
+                    "amount": "30g"
+                },
+                {
+                    "name": "Cornflour",
+                    "amount": "3g"
+                },
+                {
+                    "name": "Baking soda",
+                    "amount": "4g"
+                }
+            ]
+        },
+        {
+            "Breading": [
+    
+                {
+                    "name": "Flour",
+                    "amount": "200g"
+                },
+                {
+                    "name": "Cornflour",
+                    "amount": "200g"
+                },
+                {
+                    "name": "Salt",
+                    "amount": "15g"
+                },
+                {
+                    "name": "Baking soda",
+                    "amount": "6g"
+                }
+            ]
+        }
+    ],
+    "steps": [
+        [
+            {
+                "step": "Cut and marinate chicken"
+            },
+            {
+                "step": "Make breading flour",
+                "notes": "whisk whisk whisk"
+            },
+            {
+                "step": "Take a bit under half of the breading flour into another bowl and add water to make slurry, add some of this back into main bowl to make crags"
+            },
+            {
+                "step": "Place marinated chicken on paper towels and pat dry"
+            },
+            {
+                "step": "Coat marinated chicken in flour"
+            },
+            {
+                "step": "Add chicken to slurry"
+            },
+            {
+                "step": "Add chicken to breading flour"
+            },
+            {
+                "step": "Place chicken on wire rack"
+            },
+            {
+                "step": "Deep fry @ 150c for 4-5 mins until golden brown"
+            },
+            {
+                "step": "Let rest while oil heats further"
+            },
+            {
+                "step": "Deep fry @ 170c for 1-2 mins"
+            }
+        ]
+    ]
+}

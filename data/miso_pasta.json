@@ -1,0 +1,66 @@
+{
+    "name": "Miso Pasta 🍝",
+    "ingredients": [
+        {
+            "name": "Spaghetti",
+            "amount": "Bag"
+        },
+        {
+            "name": "Double cream",
+            "amount": "Tub"
+        },
+        {
+            "name": "Bacon",
+            "amount": "A few"
+        },
+        {
+            "name": "Mushrooms",
+            "amount": "For flavour"
+        },
+        {
+            "name": "Parmesean",
+            "amount": "How much I can be bothered to grate"
+        },
+        {
+            "name": "Thyme",
+            "amount": "Not too much"
+        },
+        {
+            "name": "Lemon juice",
+            "amount": "Couple squeezes"
+        }
+    ],
+    "steps": [
+        [
+            {
+                "step": "Fry mushrooms in butter and olive oil",
+                "notes": "Till golden brown"
+            },
+            {
+                "step": "Add chopped thyme and bacon",
+                "notes": "Bacon first, thyme second"
+            },
+            {
+                "step": "Cook pasta"
+            },
+            {
+                "step": "Add double cream and miso paste"
+            },
+            {
+                "step": "Grate cheese"
+            },
+            {
+                "step": "Add most of cheese to sauce"
+            },
+            {
+                "step": "Add small amount of lemon juice"
+            },
+            {
+                "step": "Add pasta to sauce"
+            },
+            {
+                "step": "Plate and sprinkle with parm"
+            }
+        ]
+    ]
+}
