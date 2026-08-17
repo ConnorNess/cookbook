@@ -1,6 +1,9 @@
 use dioxus::prelude::*;
-mod components;
 use crate::components::Cards;
+
+pub mod models;
+pub mod components;
+
 
 #[derive(Debug, Clone, Routable, PartialEq)]
 #[rustfmt::skip]

@@ -3,7 +3,7 @@ use serde::Deserialize;
 use super::Ingredient;
 use super::Subsection;
 
-#[derive(Debug, Deserialize, Clone)]
+#[derive(Debug, Deserialize, PartialEq, Clone)]
 #[serde(untagged)]
 pub enum IngredientStep {
     Single(Ingredient),

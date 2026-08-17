@@ -3,7 +3,7 @@ use serde::Deserialize;
 use super::IngredientStep;
 use super::Step;
 
-#[derive(Debug, Deserialize, Clone)]
+#[derive(Debug, Deserialize, PartialEq, Clone)]
 pub struct Recipe {
     pub name: String,
     pub notes: Option<String>,
