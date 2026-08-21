@@ -1,5 +1,5 @@
-use dioxus::prelude::*;
 use crate::models::Recipe;
+use dioxus::prelude::*;
 
 #[component]
 pub fn RecipeCard(recipe: Recipe) -> Element {

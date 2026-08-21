@@ -1,5 +1,5 @@
-pub mod recipe_card;
 pub mod cards;
+pub mod recipe_card;
 
-pub use recipe_card::RecipeCard;
 pub use cards::Cards;
+pub use recipe_card::RecipeCard;

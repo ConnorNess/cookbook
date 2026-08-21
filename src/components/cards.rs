@@ -1,17 +1,19 @@
-use dioxus::prelude::*;
 use crate::components::RecipeCard;
-use crate::models::{Recipe};
+use crate::models::Recipe;
+use dioxus::prelude::*;
 
 #[component]
 pub fn Cards() -> Element {
-
     // replace with json loads
-    let recipes = vec![Recipe{
-        name: "Test".to_string(),
-        notes: Some("Notes".to_string()),
-        ingredients: vec![],
-        steps: vec![vec![]],
-    }; 9];
+    let recipes = vec![
+        Recipe {
+            name: "Test".to_string(),
+            notes: Some("Notes".to_string()),
+            ingredients: vec![],
+            steps: vec![vec![]],
+        };
+        9
+    ];
 
     rsx! {
         div { class: "px-[20%]",
