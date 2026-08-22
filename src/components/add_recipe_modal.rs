@@ -299,11 +299,11 @@ pub fn AddRecipeModal(
                             }
                         }
                         button {
-                            class: "mt-4 flex h-10 w-10 items-center justify-center rounded-full border border-gray-400 text-xl font-semibold hover:border-indigo-600 hover:text-indigo-600",
+                            class: "mt-4 flex items-center gap-2 rounded-lg border border-gray-400 px-3 py-2 text-sm font-medium hover:border-indigo-600 hover:text-indigo-600",
                             r#type: "button",
                             aria_label: "Add step",
                             onclick: move |_| steps.with_mut(|steps| steps.push(String::new())),
-                            "+"
+                            "+ Add step"
                         }
                     }
                 }
