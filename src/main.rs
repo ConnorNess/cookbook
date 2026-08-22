@@ -3,6 +3,7 @@ use dioxus::prelude::*;
 
 pub mod components;
 pub mod models;
+pub mod recipes;
 
 #[derive(Debug, Clone, Routable, PartialEq)]
 enum Route {
